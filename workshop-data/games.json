@@ -146,7 +146,7 @@
             "Now using data from TCGdex for weekly cards update."
         ],
         "createdAt": "2026-09-26",
-        "lastUpdated": "2026-11-20",
+        "lastUpdated": "2026-12-07",
         "popularity": 10814
     },
     {
@@ -712,7 +712,7 @@
             "Big update:\n- Constructed Format release\n- Pick-and-Ban Format release (still pending automated pregame draft setup)\n- Current cards added to database"
         ],
         "createdAt": "2026-10-12",
-        "lastUpdated": "2026-12-03",
+        "lastUpdated": "2026-12-07",
         "popularity": 0
     },
     {
@@ -783,7 +783,7 @@
             "First release!"
         ],
         "createdAt": "2026-10-26",
-        "lastUpdated": "2026-11-30",
+        "lastUpdated": "2026-12-07",
         "popularity": 0
     },
     {
