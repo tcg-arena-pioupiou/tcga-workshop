@@ -174,5 +174,8 @@
     {
         "name": "The Journey TCG",
         "workshopUrl": "https://valcur.github.io/TCG-Arena-Journey/Workshop/workshop.json"
+    },
+    {        "name": "Metaverse Reborn Online",
+        "workshopUrl": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/THE%20GAME.json"
     }
 ]
