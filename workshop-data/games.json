@@ -232,7 +232,7 @@
         ],
         "updates": [],
         "createdAt": "2026-09-26",
-        "lastUpdated": "2026-09-27",
+        "lastUpdated": "2026-12-08",
         "popularity": 32000
     },
     {
@@ -898,6 +898,27 @@
         ],
         "createdAt": "2026-11-27",
         "lastUpdated": "2026-11-29",
+        "popularity": 0
+    },
+    {
+        "name": "Metaverse Reborn Online",
+        "author": "Ace OR Ink on discord",
+        "workshopUrl": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/THE%20GAME.json",
+        "gameUrl": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/Game_Metaverse%20Reborn%20Online.json",
+        "imageUrl": "https://github.com/Kiba-Duelist/Metaverse-Reborn/blob/main/37b73b6e2e7ed047019963b8d2235a8d.png?raw=true",
+        "tags": "TCG,Video Games,Movies",
+        "langs": [
+            "en"
+        ],
+        "useAiArts": false,
+        "screenshotUrls": [
+            "https://github.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/blob/main/costume1.png?raw=true"
+        ],
+        "updates": [
+            "Full Release! - Adds all of Set 1: Across The New Game + the Starter Decks of this set"
+        ],
+        "createdAt": "2026-12-08",
+        "lastUpdated": "2026-12-08",
         "popularity": 0
     }
 ]
