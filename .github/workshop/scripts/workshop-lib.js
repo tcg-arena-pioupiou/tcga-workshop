@@ -200,6 +200,8 @@ function normalizeText(v) {
 }
 
 const isNonEmptyString = (v) => typeof v === "string" && v.trim().length > 0;
+// Champ optionnel laissé vide : absent, null, false ou texte vide comptent comme non renseigné
+const isUnset = (v) => v === undefined || v === null || v === false || (typeof v === "string" && v.trim() === "");
 
 // --- Validation du workshop.json ---
 
@@ -233,7 +235,7 @@ function validateWorkshop(ws) {
         !(Array.isArray(ws.screenshotUrls) && ws.screenshotUrls.every(isNonEmptyString))) {
         errors.push(`"screenshotUrls" must be a list of full links (https://...)`);
     }
-    if (ws.descriptionUrl !== undefined && !isNonEmptyString(ws.descriptionUrl)) {
+    if (!isUnset(ws.descriptionUrl) && !isNonEmptyString(ws.descriptionUrl)) {
         errors.push(`"descriptionUrl" must be a full link (https://...) to a .md file`);
     }
     if (ws.updates !== undefined &&
@@ -257,9 +259,9 @@ async function loadGame(workshopUrl, previousState) {
     const gameUrl = requireUrl(ws.gameUrl, "gameUrl");
     const screenshotUrls = (ws.screenshotUrls || [])
         .map((u, i) => requireUrl(u, `screenshotUrls[${i}]`));
-    const descriptionUrl = ws.descriptionUrl
-        ? requireUrl(ws.descriptionUrl, "descriptionUrl")
-        : undefined;
+    const descriptionUrl = isUnset(ws.descriptionUrl)
+        ? undefined
+        : requireUrl(ws.descriptionUrl, "descriptionUrl");
 
     // Nom et image viennent du JSON du jeu lui-même
     const gameJson = await fetchJson(gameUrl, LIMITS.gameBytes);
