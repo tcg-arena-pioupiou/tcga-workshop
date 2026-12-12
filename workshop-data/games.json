@@ -232,7 +232,7 @@
         ],
         "updates": [],
         "createdAt": "2026-09-26",
-        "lastUpdated": "2026-12-09",
+        "lastUpdated": "2026-12-12",
         "popularity": 32000
     },
     {
@@ -577,7 +577,7 @@
         ],
         "updates": [],
         "createdAt": "2026-09-26",
-        "lastUpdated": "2026-12-10",
+        "lastUpdated": "2026-12-12",
         "popularity": 212
     },
     {
@@ -700,7 +700,7 @@
         "author": "Gage Bacon",
         "workshopUrl": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Workshop.json",
         "gameUrl": "https://gagebacon.github.io/Blood-and-Salt-Siege_Public-Domain/Game.json",
-        "imageUrl": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/82aed62ce97ce8b0a1585724b18be1425f719edb/Card%20Gallery/__Card%20Back_Mercenaries.png",
+        "imageUrl": "https://raw.githubusercontent.com/gagebacon/Blood-and-Salt-Siege_Public-Domain/286ad5252489569cd5664e82f8cd3089a11aa29c/Card%20Gallery/Operation%20Iron%20Bayou.png",
         "tags": "tcg, 2-players, search-and-destroy, tactical shooter, destructible environments, character-centric, pick-and-ban, constructed",
         "langs": [
             "en"
@@ -712,7 +712,7 @@
             "Big update:\n- Constructed Format release\n- Pick-and-Ban Format release (still pending automated pregame draft setup)\n- Current cards added to database"
         ],
         "createdAt": "2026-10-12",
-        "lastUpdated": "2026-12-07",
+        "lastUpdated": "2026-12-12",
         "popularity": 0
     },
     {
