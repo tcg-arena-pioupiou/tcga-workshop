@@ -177,5 +177,9 @@
     },
     {        "name": "Metaverse Reborn Online",
         "workshopUrl": "https://raw.githubusercontent.com/Kiba-Duelist/Metaverse-Reborn-FULL-GAME/refs/heads/main/THE%20GAME.json"
+    },
+    {
+        "name": "Adonai",
+        "workshopUrl": "https://raw.githubusercontent.com/evertondevigilli/Adonai/refs/heads/main/workshop.json"
     }
 ]
